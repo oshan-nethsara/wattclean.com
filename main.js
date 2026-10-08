@@ -5,8 +5,8 @@
 (function () {
   'use strict';
 
-  var header    = document.getElementById('top');
-  var nav       = document.getElementById('nav');
+  var header = document.getElementById('top');
+  var nav = document.getElementById('nav');
   var burgerBtn = document.getElementById('burger-btn');
 
   /* ── Transparent → Frosted header on scroll ── */
@@ -87,19 +87,19 @@
   if (bookingForm) {
     bookingForm.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var f   = ev.target;
+      var f = ev.target;
       var val = function (k) { return f.elements[k].value.trim(); };
 
       var lines = [
         'Hello Watt Clean, I would like to book a service.',
-        'Name: '    + val('n'),
-        'Phone: '   + val('p')
+        'Name: ' + val('n'),
+        'Phone: ' + val('p')
       ];
-      if (val('e')) lines.push('Email: '   + val('e'));
+      if (val('e')) lines.push('Email: ' + val('e'));
       lines.push('Service: ' + val('s'));
       if (val('m')) lines.push('Message: ' + val('m'));
 
-      var url = 'https://wa.me/94706881000?text=' + encodeURIComponent(lines.join('\n'));
+      var url = 'https://wa.me/94704883000?text=' + encodeURIComponent(lines.join('\n'));
       var win = window.open(url, '_blank', 'noopener');
       var hint = document.getElementById('form-hint');
 
